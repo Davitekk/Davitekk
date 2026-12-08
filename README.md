@@ -5,7 +5,8 @@
 A Guy which likes Tech and [Beat Saber](https://www.beatsaber.com/) alot, still learning alot and makes random silly projects by myself or with AI!
 
 I like modding anything that I encounter, if it's Android or Linux, I probably modded it (*Not only limited to Linux and Android*)
-Fun Fact: I have gone as far as even modding Vacuum Robots and Videophones made by Telecom Italia in the 2000s (and running DOOM on one)
+
+Fun Fact: I have gone as far as even modding Vacuum Robots and Videophones made by Telecom Italia in the 2000s (and running DOOM on one!)
 
 <!--
 **Davitekk/Davitekk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
